@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CodeAlpha Internship Projects
 
 This repository contains the work completed as part of the CodeAlpha Internship.
@@ -27,3 +28,7 @@ This project focuses on backend development and database structure as part of th
 
 ## Author
 Ramya Ashok
+=======
+# Task1
+Simple E-commerce Store with product listings and minimal cart functionality.
+>>>>>>> 52069cfc3db40fee604989eda36b2eea82df9071
