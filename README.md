@@ -1,17 +1,6 @@
-<<<<<<< HEAD
-# CodeAlpha Internship Projects
 
-This repository contains the work completed as part of the CodeAlpha Internship.
 
-## Project 1: Project Management System
-- Developed using Django
-- Features:
-  - Project model
-  - Task model
-  - Comment model
-  - Admin panel configuration
-
-## Project 2: E-commerce Backend (Basic)
+## Project 1: E-commerce Backend (Basic)
 - Developed using Django
 - Features:
   - Product model
